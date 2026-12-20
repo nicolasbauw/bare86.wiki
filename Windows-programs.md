@@ -109,7 +109,7 @@ not recognise (a hash it does not know) is never overwritten. The exact releases
 - No Windows desktop, and no Windows 95/98 itself.
 - Glide: only Glide 2 (`glide2x.dll`); a program that needs `glide3x.dll` does not run.
 - Demos built as Java programs (they need Microsoft's Java virtual machine) do not run.
-- Wine does not offer 8-bit paletted textures to Direct3D, and neither does wine9x.
+- Direct3D in Wine does not offer 8-bit paletted textures; wine9x's DirectDraw does offer them (bare86.5), for the programs that require them.
 - Windows programs are less tested than DOS ones. In a sweep of 86 Direct3D 8 demos from scene.org, run 60 seconds
   each (December 2026), 44 showed three scenes or more, 19 showed one or two, 21 stayed black and 2 crashed.
 
